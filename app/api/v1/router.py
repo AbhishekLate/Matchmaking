@@ -1,0 +1,10 @@
+from fastapi import APIRouter
+
+from app.api.v1.endpoints import auth, education, matching, profiles, users
+
+api_router = APIRouter()
+api_router.include_router(auth.router)
+api_router.include_router(users.router)
+api_router.include_router(profiles.router)
+api_router.include_router(education.router)
+api_router.include_router(matching.router)
