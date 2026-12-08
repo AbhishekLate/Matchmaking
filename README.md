@@ -1,6 +1,6 @@
-# Graduate Matrimony API
+# Graduate Matrimony
 
-Production-oriented FastAPI backend for a **curated matrimony platform** for verified degree holders, with coordinator-led verification and introductions (mentor / bureau workflow).
+Production-oriented **FastAPI** backend and **React** frontend for a curated matrimony platform for verified degree holders, with coordinator-led verification and introductions (mentor / bureau workflow).
 
 ## Architecture
 
@@ -60,6 +60,18 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 ```
 
 Open **http://localhost:8000/docs** for OpenAPI.
+
+### React frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open **http://localhost:5173**. Vite proxies `/api` to the backend on port 8000.
+
+For production builds, set `VITE_API_BASE_URL` to your API origin (e.g. `https://api.example.com`) and run `npm run build`.
 
 ### Phone OTP (development)
 
